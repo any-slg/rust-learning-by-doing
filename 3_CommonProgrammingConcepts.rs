@@ -17,7 +17,7 @@ const THREE_HOURS_IN_SECONDS: u32 = 60 * 60 * 3;
 fn main() {
     println!("Hello, world!"); //println! is a macro that prints formatted strings. Macros end with ! and don’t behave exactly like functions.
     
-    // =============================
+    // ======
     //  VARIABLES & MUTABILITY
     // =============================
     // - Variables are immutable by default in Rust
@@ -34,7 +34,7 @@ fn main() {
     y = 6;
     println!("The value of y is: {y}");
 
-/*  =============================
+/*  
      CONSTANTS IN RUST
     =============================
     - Declared using `const`, NOT `let`
